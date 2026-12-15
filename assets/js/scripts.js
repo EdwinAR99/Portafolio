@@ -73,7 +73,84 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Llama a la función una vez al cargar la página para determinar la sección inicial
   detectVisibleSection();
+
+  iniciarGalerias();
 });
+
+// Galerías de proyectos: miniaturas que cambian la imagen principal y visor ampliado compartido
+function iniciarGalerias() {
+  const visor = document.getElementById("visor");
+  if (!visor) return;
+
+  const visorImg = visor.querySelector(".visor-img");
+  const visorPie = visor.querySelector(".visor-pie");
+  let capturas = [];
+  let indice = 0;
+
+  function capturasDe(galeria) {
+    return Array.from(galeria.querySelectorAll(".galeria-mini")).map(function (mini) {
+      return { src: mini.dataset.src, alt: mini.dataset.alt };
+    });
+  }
+
+  function mostrarEnVisor(i) {
+    indice = (i + capturas.length) % capturas.length;
+    visorImg.src = capturas[indice].src;
+    visorImg.alt = capturas[indice].alt;
+    visorPie.textContent = capturas[indice].alt + " (" + (indice + 1) + " de " + capturas.length + ")";
+  }
+
+  document.querySelectorAll("[data-galeria]").forEach(function (galeria) {
+    const principal = galeria.querySelector(".galeria-principal");
+    const minis = galeria.querySelectorAll(".galeria-mini");
+
+    minis.forEach(function (mini) {
+      mini.addEventListener("click", function () {
+        principal.src = mini.dataset.src;
+        principal.alt = mini.dataset.alt;
+        minis.forEach(function (m) {
+          m.classList.remove("activa");
+          m.setAttribute("aria-pressed", "false");
+        });
+        mini.classList.add("activa");
+        mini.setAttribute("aria-pressed", "true");
+      });
+    });
+
+    const tarjeta = galeria.closest(".proyecto-card");
+    const boton = tarjeta && tarjeta.querySelector("[data-abrir-galeria]");
+    if (boton) {
+      boton.addEventListener("click", function () {
+        capturas = capturasDe(galeria);
+        mostrarEnVisor(0);
+        visor.showModal();
+      });
+    }
+  });
+
+  visor.querySelector(".visor-anterior").addEventListener("click", function () {
+    mostrarEnVisor(indice - 1);
+  });
+  visor.querySelector(".visor-siguiente").addEventListener("click", function () {
+    mostrarEnVisor(indice + 1);
+  });
+  visor.querySelector(".visor-cerrar").addEventListener("click", function () {
+    visor.close();
+  });
+
+  // Flechas del teclado para pasar de captura; Escape ya lo maneja <dialog>
+  visor.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") mostrarEnVisor(indice - 1);
+    if (e.key === "ArrowRight") mostrarEnVisor(indice + 1);
+  });
+
+  // Clic fuera de la imagen (sobre el fondo del diálogo) cierra el visor
+  visor.addEventListener("click", function (e) {
+    if (e.target === visor || e.target === visor.querySelector(".visor-contenido")) {
+      visor.close();
+    }
+  });
+}
 
 // Función para timeline
 function seleccionar(link) {

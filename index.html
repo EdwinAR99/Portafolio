@@ -78,7 +78,7 @@
                 implementación y la validación. Además, tengo conocimientos en programación estructurada, programación 
                 orientada a objetos (POO) e inteligencia artificial (IA), y experiencia en aseguramiento de calidad (QA), marcos 
                 ágiles, definición de requisitos y pruebas de software."</p>
-            <a href="https://drive.google.com/file/d/1mbrbpq5Xj-GlOToyIdY1ya1jiCmE3oQA/view?usp=sharing" download="Curriculum">Descargar CV</a>
+            <a href="https://drive.google.com/file/d/1mbrbpq5Xj-GlOToyIdY1ya1jiCmE3oQA/view?usp=sharing" target="_blank" rel="noopener">Descargar CV</a>
         </div>
     </section>
 
@@ -88,7 +88,7 @@
         <div class="timeline">
 
             <!-- Entrada 1 (Izquierda) -->
-            <div class="timeline-item left">
+            <div class="timeline-item left" id="exp-makrosoft-fullstack">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="fecha"><i class="fa-regular fa-calendar-days"></i> NOVIEMBRE 2026 - DICIEMBRE 2026</span>
@@ -113,7 +113,7 @@
             </div>
 
             <!-- Entrada 2 (Derecha) -->
-            <div class="timeline-item right">
+            <div class="timeline-item right" id="exp-gse">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="fecha"><i class="fa-regular fa-calendar-days"></i> JUNIO 2025 - JULIO 2026</span>
@@ -137,7 +137,7 @@
             </div>
 
             <!-- Entrada 3 (Izquierda) -->
-            <div class="timeline-item left">
+            <div class="timeline-item left" id="exp-makrosoft-back">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
                     <span class="fecha"><i class="fa-regular fa-calendar-days"></i> DICIEMBRE 2024 - MAYO 2025</span>
@@ -286,7 +286,7 @@
 
     <!--SECCION HABILIDADES-->
     <section class="contenedor-skills" id="skills">
-        <h3 class="titulo-seccion">MY STACK TECNOLÓGICO</h3>
+        <h3 class="titulo-seccion">STACK TECNOLÓGICO</h3>
         <div class="skill">
             <img src="./assets/img/logos/spring.png" alt="Springboot" loading="lazy" class="icon icon-card">
             <img src="./assets/img/logos/nodejs.png" alt="nodejs" loading="lazy" class="icon icon-card">
@@ -298,32 +298,128 @@
 
     <!--SECCION PROYECTOS-->
     <section id="proyectos">
-        <!--<h3 id="titulo-seccion">MIS PROYECTOS</h3>
-        <div class="fila">
-            <div class="proyecto">
-                <div class="overlay">
+        <h3 class="titulo-seccion">Proyectos</h3>
+        <div class="proyectos-grid">
 
+            <!-- Proyecto 1: BeMyself (captura desplazable) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-preview--scroll">
+                    <img src="./assets/img/proyectos/bemyself/pagina.webp"
+                        alt="BeMyself: página principal completa del sitio, desde la portada hasta el pie de página"
+                        loading="lazy">
                 </div>
-            </div>
-        </div>-->
-        <div class="conten">
-            <div class="conten-img">
-                <img src="./assets/img/404.png" alt="">
-                <p class="conten-number">404</p>
-            </div>
-            <div class="conten-desc">
-                <p class="conten-error">
-                    UPSSSS!! AUN NO HE SUBIDO PROYECTOS
-                </p>
-                <a href="#inicio" class="conten-button">VOLVER AL INICIO</a>
-                <a href="#contacto" class="conten-button">IR A CONTACTO</a>
-            </div>
+                <div class="proyecto-cuerpo">
+                    <h4>BeMyself</h4>
+                    <a href="#exp-gse" class="proyecto-contexto">Gestión de Seguridad Electrónica S.A.</a>
+                    <p>Plataforma de identidad digital: las organizaciones emiten y administran credenciales
+                        verificables, y cada persona las guarda y comparte desde una billetera en su celular, con un
+                        modelo de identidad autosoberana (SSI) pensado para reducir el fraude.</p>
+                    <div class="proyecto-acciones">
+                        <a href="https://bemyself.com/" target="_blank" rel="noopener" class="btn-proyecto">
+                            Ver sitio <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Proyecto 2: SAB (galería) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-galeria" data-galeria>
+                    <img class="galeria-principal" src="./assets/img/proyectos/sab/01-perfil.webp"
+                        alt="SAB: perfil de usuario con sus roles asignados" loading="lazy">
+                    <div class="galeria-miniaturas">
+                        <button type="button" class="galeria-mini activa" aria-pressed="true"
+                            data-src="./assets/img/proyectos/sab/01-perfil.webp"
+                            data-alt="SAB: perfil de usuario con sus roles asignados">
+                            <img src="./assets/img/proyectos/sab/01-perfil.webp" alt="Ver perfil de usuario" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="./assets/img/proyectos/sab/02-usuarios.webp"
+                            data-alt="SAB: gestión de usuarios con filtros por nombre, rol y estado">
+                            <img src="./assets/img/proyectos/sab/02-usuarios.webp" alt="Ver gestión de usuarios" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="./assets/img/proyectos/sab/03-roles.webp"
+                            data-alt="SAB: asignación de roles a un usuario">
+                            <img src="./assets/img/proyectos/sab/03-roles.webp" alt="Ver asignación de roles" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="./assets/img/proyectos/sab/04-login.webp"
+                            data-alt="SAB: inicio de sesión para funcionarios y proveedores">
+                            <img src="./assets/img/proyectos/sab/04-login.webp" alt="Ver inicio de sesión" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+                <div class="proyecto-cuerpo">
+                    <h4>SAB</h4>
+                    <a href="#exp-makrosoft-fullstack" class="proyecto-contexto">Makrosoft S.A.S.</a>
+                    <p>Sistema de Adquisición de Bienes para el área de compras de una entidad pública: centraliza la
+                        solicitud de productos, la cotización masiva con proveedores y la evaluación de ofertas por
+                        calidad y precio con apoyo de analítica de datos. Trabajé en él en dos etapas del proyecto.</p>
+                    <div class="proyecto-acciones">
+                        <button type="button" class="btn-proyecto" data-abrir-galeria>
+                            Ver galería <i class="fa-regular fa-images"></i></button>
+                        <a href="https://sab-angular_app_4201.docxflow.com:8343/sab/login" target="_blank"
+                            rel="noopener" class="enlace-secundario">Ir al sitio</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Proyecto 3: Sistema de Gestión Docente (galería) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-galeria" data-galeria>
+                    <img class="galeria-principal" src="./assets/img/proyectos/gestion-docente/02-inicio.webp"
+                        alt="Sistema de Gestión Docente: pantalla de inicio con el menú de módulos" loading="lazy">
+                    <div class="galeria-miniaturas">
+                        <button type="button" class="galeria-mini activa" aria-pressed="true"
+                            data-src="./assets/img/proyectos/gestion-docente/02-inicio.webp"
+                            data-alt="Sistema de Gestión Docente: pantalla de inicio con el menú de módulos">
+                            <img src="./assets/img/proyectos/gestion-docente/02-inicio.webp" alt="Ver pantalla de inicio" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="./assets/img/proyectos/gestion-docente/03-plan-estudio.webp"
+                            data-alt="Sistema de Gestión Docente: detalle de un plan de estudio con sus materias">
+                            <img src="./assets/img/proyectos/gestion-docente/03-plan-estudio.webp" alt="Ver detalle del plan de estudio" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="./assets/img/proyectos/gestion-docente/01-login.webp"
+                            data-alt="Sistema de Gestión Docente: inicio de sesión con la cuenta institucional de Google">
+                            <img src="./assets/img/proyectos/gestion-docente/01-login.webp" alt="Ver inicio de sesión" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+                <div class="proyecto-cuerpo">
+                    <h4>Sistema de Gestión Docente</h4>
+                    <span class="proyecto-contexto">Trabajo de grado · Universidad del Cauca · 2025</span>
+                    <p>Sistema web para la Facultad de Ingeniería Electrónica y Telecomunicaciones (FIET) que reúne el
+                        calendario académico, la gestión de actividades docentes, las necesidades de cada plan de
+                        estudio, estadísticas y el acceso a la evaluación docente, con ingreso mediante la cuenta
+                        institucional de Google. Lo desarrollé con Angular, Spring Boot y PostgreSQL.</p>
+                    <div class="proyecto-acciones">
+                        <button type="button" class="btn-proyecto" data-abrir-galeria>
+                            Ver galería <i class="fa-regular fa-images"></i></button>
+                    </div>
+                </div>
+            </article>
+
         </div>
     </section>
 
+    <!-- VISOR AMPLIADO DE CAPTURAS (compartido por todas las galerías) -->
+    <dialog id="visor" class="visor" aria-label="Galería de capturas">
+        <div class="visor-contenido">
+            <button type="button" class="visor-cerrar" aria-label="Cerrar galería"><i class="fa-solid fa-xmark"></i></button>
+            <button type="button" class="visor-nav visor-anterior" aria-label="Captura anterior"><i class="fa-solid fa-chevron-left"></i></button>
+            <figure>
+                <img class="visor-img" src="" alt="">
+                <figcaption class="visor-pie"></figcaption>
+            </figure>
+            <button type="button" class="visor-nav visor-siguiente" aria-label="Captura siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </dialog>
+
     <!--SECCION CONTACTO-->
     <section id="contacto">
-        <h3 class="titulo-seccion">Contactame ahora</h3>
+        <h3 class="titulo-seccion">Contacta conmigo</h3>
         <div class="contenedor-form">
             <form action="https://formsubmit.co/e87cc0bf0950ad0d442ac16a5677f198" method="POST">
                 <div class="fila mitad">
