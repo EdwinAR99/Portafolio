@@ -226,7 +226,12 @@ html {
    ========================================== */
 #experiencia {
     padding: 100px 15px;
-    background: radial-gradient(circle, rgba(49, 95, 99, 1) 0%, rgba(0, 18, 25, 1) 100%);
+    background: linear-gradient(#eb5a5acc, rgba(33, 16, 16, 0.8)),
+        url('../img/—Pngtree—2\ 5d\ learn\ know\ how_4117072.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
     color: #fff;
     position: relative;
 }
@@ -254,7 +259,7 @@ html {
     content: '';
     position: absolute;
     width: 4px;
-    background-color: #5b7bb4;
+    background-color: rgba(255, 255, 255, 0.7);
     top: 0;
     bottom: 0;
     left: 50%;
@@ -401,6 +406,11 @@ html {
    RESPONSIVE TIMELINE (PANTALLAS CHICAS)
    ========================================== */
 @media screen and (max-width: 900px) {
+    /* En móviles el fondo fijo se ve ampliado o no funciona; aquí se desplaza con la página */
+    #experiencia {
+        background-attachment: scroll;
+    }
+
     .timeline::after {
         left: 31px;
     }
@@ -516,12 +526,7 @@ html {
 
 /* SECCION HABILIDADES */
 .contenedor-skills {
-    background: linear-gradient(#eb5a5acc, rgba(33, 16, 16, 0.8)),
-        url('../img/—Pngtree—2\ 5d\ learn\ know\ how_4117072.jpg');
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center center;
+    background-color: #f0f4f8;
     padding: 100px 0;
     text-align: center;
 }
@@ -549,7 +554,7 @@ html {
 .contenedor-skills .skill .icon-card {
     background-color: #fff;
     border-radius: 11px;
-    box-shadow: 0 3px 10px var(--secondary-shadow);
+    box-shadow: 0 3px 10px rgba(66, 91, 132, 0.2);
     padding: 20px;
     margin: 10px;
     transition: 0.3s ease-out;
