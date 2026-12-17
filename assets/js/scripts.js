@@ -1,79 +1,74 @@
-//Funcion que aplica el estilo a la opcion seleccionada en el menu responsivo
+// Marca como activo el enlace del menú recibido y desmarca los demás
 function seleccionar(link) {
-  var opciones = document.querySelectorAll("#links a");
-  opciones[0].className = "";
-  opciones[1].className = "";
-  opciones[2].className = "";
-  opciones[3].className = "";
-  opciones[4].className = "";
-  opciones[5].className = "";
-  link.className = "seleccionado";
-
-  //Hacemos desaparecer el menu una vez se ha seleccionado
-  var x = document.getElementById("nav");
-  x.className = "";
+  document.querySelectorAll("#links a").forEach(function (opcion) {
+    opcion.classList.toggle("seleccionado", opcion === link);
+  });
 }
 
-//Funcion que muestra el menu responsive
-function responsiveMenu() {
-  var x = document.getElementById("nav");
-  if (x.className == "") {
-    x.className = "responsive";
-  } else {
-    x.className = "";
-  }
+// Menú desplegable en pantallas angostas
+function abrirCerrarMenu() {
+  const nav = document.getElementById("nav");
+  const boton = document.getElementById("icono-nav");
+  const abierto = nav.classList.toggle("responsive");
+  boton.setAttribute("aria-expanded", String(abierto));
+  boton.setAttribute("aria-label", abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación");
 }
 
-//Evento para cambiar el color de la opcion en el nav
+function cerrarMenu() {
+  const nav = document.getElementById("nav");
+  const boton = document.getElementById("icono-nav");
+  nav.classList.remove("responsive");
+  boton.setAttribute("aria-expanded", "false");
+  boton.setAttribute("aria-label", "Abrir menú de navegación");
+}
+
+// El script se carga con defer; DOMContentLoaded sigue siendo el punto de arranque
 document.addEventListener("DOMContentLoaded", function () {
-  // Obtén todas las secciones de tu página
   const sections = document.querySelectorAll("section");
+  let seccionActiva = null;
+  let pendiente = false;
 
-  // Función para determinar la sección visible
+  // Marca en el menú la sección con más área visible; solo actúa si cambió
   function detectVisibleSection() {
-    const windowHeight = window.innerHeight;
+    pendiente = false;
     const scrollPosition = window.scrollY;
-    const scrollBottom = scrollPosition + windowHeight;
-  
+    const scrollBottom = scrollPosition + window.innerHeight;
     let maxVisibleArea = 0;
     let mostVisibleSection = null;
-  
-    for (let i = 0; i < sections.length; i++) {
-      const section = sections[i];
+
+    sections.forEach(function (section) {
       const sectionTop = section.offsetTop;
       const sectionBottom = sectionTop + section.clientHeight;
-      
-      // Calcular el área visible de la sección
-      const visibleTop = Math.max(sectionTop, scrollPosition);
-      const visibleBottom = Math.min(sectionBottom, scrollBottom);
-      const visibleHeight = visibleBottom - visibleTop;
-      
+      const visibleHeight = Math.min(sectionBottom, scrollBottom) - Math.max(sectionTop, scrollPosition);
       if (visibleHeight > maxVisibleArea) {
         maxVisibleArea = visibleHeight;
         mostVisibleSection = section;
       }
-    }
-  
-    if (mostVisibleSection) {
-      // La sección con el área más grande visible es la más visible
-      const sectionId = mostVisibleSection.id;
-      
-      // Encuentra el enlace correspondiente con el atributo href
-      const link = document.querySelector(`#links a[href="#${sectionId}"]`);
-      
-      if (link) {
-        // Llama a la función seleccionar(link)
-        seleccionar(link);
-      }
-    }
+    });
+
+    if (!mostVisibleSection || mostVisibleSection === seccionActiva) return;
+    seccionActiva = mostVisibleSection;
+    const link = document.querySelector('#links a[href="#' + mostVisibleSection.id + '"]');
+    if (link) seleccionar(link);
   }
 
-  // Agrega un evento scroll para llamar a la función
-  window.addEventListener("scroll", detectVisibleSection);
+  // A lo sumo un cálculo por fotograma, en lugar de uno por cada evento de scroll
+  window.addEventListener("scroll", function () {
+    if (pendiente) return;
+    pendiente = true;
+    window.requestAnimationFrame(detectVisibleSection);
+  }, { passive: true });
 
-  // Llama a la función una vez al cargar la página para determinar la sección inicial
+  document.getElementById("icono-nav").addEventListener("click", abrirCerrarMenu);
+
+  document.querySelectorAll("#links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      seleccionar(link);
+      cerrarMenu();
+    });
+  });
+
   detectVisibleSection();
-
   iniciarGalerias();
 });
 
@@ -150,17 +145,4 @@ function iniciarGalerias() {
       visor.close();
     }
   });
-}
-
-// Función para timeline
-function seleccionar(link) {
-  var opciones = document.querySelectorAll("#links a");
-  opciones.forEach(function(opcion) {
-    opcion.className = "";
-  });
-  link.className = "seleccionado";
-
-  // Oculta menú responsive al hacer clic
-  var x = document.getElementById("nav");
-  x.className = "";
 }

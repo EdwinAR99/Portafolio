@@ -3,71 +3,97 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edwin Adrada Ruiz | Ingeniero de Sistemas · Desarrollador Backend</title>
+    <meta name="description" content="Portafolio de Edwin Adrada Ruiz, ingeniero de sistemas y desarrollador backend con Spring Boot y Node.js: experiencia, proyectos y contacto.">
+    <link rel="canonical" href="https://edwinar99.github.io/Portafolio/">
+
+    <!-- Vista previa al compartir (Open Graph y Twitter) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://edwinar99.github.io/Portafolio/">
+    <meta property="og:title" content="Edwin Adrada Ruiz | Ingeniero de Sistemas · Desarrollador Backend">
+    <meta property="og:description" content="Portafolio de Edwin Adrada Ruiz, ingeniero de sistemas y desarrollador backend con Spring Boot y Node.js: experiencia, proyectos y contacto.">
+    <meta property="og:image" content="https://edwinar99.github.io/Portafolio/assets/img/og-edwin.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Foto de Edwin Adrada Ruiz">
+    <meta property="og:locale" content="es_CO">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="icon" type="image/png" href="./assets/img/ico.png">
-    <link rel="stylesheet" href="./assets/css/styles.css?v=20261215">
-    <script src="./assets/js/scripts.js?v=20261215"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
-    <title>Edwin Adrada Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&display=swap">
+    <link rel="stylesheet" href="./assets/css/styles.css?v=20261216-2">
+    <script src="./assets/js/scripts.js?v=20261216-2" defer></script>
 </head>
 
 <body>
+    <!-- Íconos: Font Awesome Free 6.2.1 por @fontawesome, https://fontawesome.com (licencia de íconos CC BY 4.0) -->
+    <svg hidden xmlns="http://www.w3.org/2000/svg">
+        <symbol id="i-arrow-up-right-from-square" viewBox="0 0 512 512"><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/></symbol>
+        <symbol id="i-bars" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></symbol>
+        <symbol id="i-calendar-days" viewBox="0 0 448 512"><path d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"/></symbol>
+        <symbol id="i-chevron-left" viewBox="0 0 384 512"><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 278.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/></symbol>
+        <symbol id="i-chevron-right" viewBox="0 0 384 512"><path d="M342.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L274.7 256 105.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></symbol>
+        <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+        <symbol id="i-images" viewBox="0 0 576 512"><path d="M512 32H160c-35.35 0-64 28.65-64 64v224c0 35.35 28.65 64 64 64H512c35.35 0 64-28.65 64-64V96C576 60.65 547.3 32 512 32zM528 320c0 8.822-7.178 16-16 16h-16l-109.3-160.9C383.7 170.7 378.7 168 373.3 168c-5.352 0-10.35 2.672-13.31 7.125l-62.74 94.11L274.9 238.6C271.9 234.4 267.1 232 262 232c-5.109 0-9.914 2.441-12.93 6.574L176 336H160c-8.822 0-16-7.178-16-16V96c0-8.822 7.178-16 16-16H512c8.822 0 16 7.178 16 16V320zM224 112c-17.67 0-32 14.33-32 32s14.33 32 32 32c17.68 0 32-14.33 32-32S241.7 112 224 112zM456 480H120C53.83 480 0 426.2 0 360v-240C0 106.8 10.75 96 24 96S48 106.8 48 120v240c0 39.7 32.3 72 72 72h336c13.25 0 24 10.75 24 24S469.3 480 456 480z"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+        <symbol id="i-xmark" viewBox="0 0 320 512"><path d="M310.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 210.7 54.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L114.7 256 9.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 301.3 265.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L205.3 256 310.6 150.6z"/></symbol>
+    </svg>
+
     <!--SECCION INICIAL-->
     <section id="inicio">
         <div class="contenido">
             <header>
                 <div class="contenido-header">
-                    <a href="#inicio" style="text-decoration: none;">
-                        <h1>&lt;/ED&gt;</h1>
-                    </a>
-                    <nav id="nav" class="">
+                    <a href="#inicio" class="logo" aria-label="Ir al inicio">&lt;/ED&gt;</a>
+                    <nav id="nav" class="" aria-label="Secciones">
                         <ul id="links">
-                            <li><a href="#inicio" class="seleccionado" onclick="seleccionar(this)">INICIO</a></li>
-                            <li><a href="#sobremi" onclick="seleccionar(this)">SOBRE MI</a></li>
-                            <li><a href="#experiencia" onclick="seleccionar(this)">EXPERIENCIA</a></li>
-                            <!-- <li><a href="#servicios" onclick="seleccionar(this)">SERVICIOS</a></li> -->
-                            <li><a href="#skills" onclick="seleccionar(this)">TECNOLOGIAS</a></li>
-                            <li><a href="#proyectos" onclick="seleccionar(this)">PROYECTOS</a></li>
-                            <li><a href="#contacto" onclick="seleccionar(this)">CONTACTO</a></li>
+                            <li><a href="#inicio" class="seleccionado">INICIO</a></li>
+                            <li><a href="#sobremi">SOBRE MÍ</a></li>
+                            <li><a href="#experiencia">EXPERIENCIA</a></li>
+                            <li><a href="#skills">TECNOLOGÍAS</a></li>
+                            <li><a href="#proyectos">PROYECTOS</a></li>
+                            <li><a href="#contacto">CONTACTO</a></li>
                         </ul>
                     </nav>
                     <!--ICONOS-->
-                    <div id="icono-nav" onclick="responsiveMenu()">
-                        <i class="fa-solid fa-bars"></i>
-                    </div>
+                    <button type="button" id="icono-nav" aria-label="Abrir menú de navegación" aria-expanded="false"
+                        aria-controls="nav">
+                        <svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-bars"></use></svg>
+                    </button>
 
                     <!--SOCIAL NET-->
                     <div class="redes">
-                        <a href="https://www.facebook.com/edwin.adradaruiz/" style="display:none;"><i class="fa-brands fa-facebook"></i></a>
-                        <a href="https://github.com/EdwinAR99"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/edwin-adrada-ruiz-a47307247/"><i
-                                class="fa-brands fa-linkedin"></i></a>
-                        <a href="https://www.instagram.com/itami_no_kami/" style="display:none;"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/EdwinAR99" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icono" viewBox="0 0 496 512" aria-hidden="true"><use href="#i-github"></use></svg></a>
+                        <a href="https://www.linkedin.com/in/edwin-adrada-ruiz-a47307247/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
                     </div>
                 </div>
             </header>
             <div class="presentacion">
                 <p class="bienvenida">Bienvenidos</p>
-                <h2>Soy <span>Edwin Adrada Ruiz</span>, Ingeniero de Sistemas</h2>
-                <p class="descripcion">"Soy profesional en ingeniería de sistemas y ADSO. Me apasiona el desarrollo de software y su aplicacion, 
-                    me destaco profesionalmente desarrollo web, especificamente en el lado del servidor y gestion de bases de datos SQL/NOSQL. Además, tambien 
-                    tengo conocimientos en frontend, uso de la IA en el desarrollo, langchain, ingenieria de requisitos y modelado de procesos."</p>
+                <h1>Soy <span>Edwin Adrada Ruiz</span>, INGENIERO DE SISTEMAS</h1>
+                <p class="descripcion">Soy profesional en ingeniería de sistemas y ADSO. Me apasiona el desarrollo de software y su aplicación;
+                    me destaco profesionalmente en el desarrollo web, específicamente en el lado del servidor y la gestión de bases de datos SQL/NoSQL. Además,
+                    tengo conocimientos en frontend, uso de la IA en el desarrollo, LangChain, ingeniería de requisitos y modelado de procesos.</p>
                 <a href="#sobremi">Ver más</a>
             </div>
         </div>
     </section>
 
+    <main>
+
     <!--SECCION ABOUT ME-->
     <section id="sobremi">
         <div class="contenedor-foto">
-            <img src="./assets/img/foto.jpg" alt="">
+            <img src="./assets/img/foto.webp" alt="Foto de Edwin Adrada Ruiz" width="800" height="1067">
         </div>
         <div class="sobremi">
-            <p class="titulo-seccion">Sobre Mí</p>
-            <h2>Hola, soy <span>Edwin Adrada Ruiz</span></h2>
-            <h3>Ingeniero de Sistemas y Desarrollador de Software</h3>
-            <p>"Soy un desarrollador de software de Colombia. Cuento con 2 años de experiencia en el ámbito profesional. 
+            <h2 class="titulo-seccion">Sobre mí</h2>
+            <p class="saludo">Hola, soy <span>Edwin Adrada Ruiz</span></p>
+            <p class="subtitulo">Ingeniero de Sistemas y Desarrollador de Software</p>
+            <p>Soy un desarrollador de software de Colombia. Cuento con 2 años de experiencia en el ámbito profesional. 
                 A lo largo de mis estudios universitarios y mi carrera profesional, he descubierto y adquirido un amplio 
                 conocimiento sobre el desarrollo de software, en lenguajes como Java, Python, C# y JavaScript. 
                 Me especializo en Back-End con Spring Boot y Node.js, y tengo fundamentos de Front-End en Angular y React. 
@@ -77,23 +103,23 @@
                 especificaciones con OpenSpec, desde el análisis de historias de usuario y la propuesta de diseño hasta la 
                 implementación y la validación. Además, tengo conocimientos en programación estructurada, programación 
                 orientada a objetos (POO) e inteligencia artificial (IA), y experiencia en aseguramiento de calidad (QA), marcos 
-                ágiles, definición de requisitos y pruebas de software."</p>
+                ágiles, definición de requisitos y pruebas de software.</p>
             <a href="https://drive.google.com/file/d/1mbrbpq5Xj-GlOToyIdY1ya1jiCmE3oQA/view?usp=sharing" target="_blank" rel="noopener">Descargar CV</a>
         </div>
     </section>
 
     <!-- SECCION EXPERIENCIA -->
     <section id="experiencia">
-        <h3 class="titulo-seccion">EXPERIENCIA LABORAL</h3>
+        <h2 class="titulo-seccion">EXPERIENCIA LABORAL</h2>
         <div class="timeline">
 
             <!-- Entrada 1 (Izquierda) -->
             <div class="timeline-item left" id="exp-makrosoft-fullstack">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                    <span class="fecha"><i class="fa-regular fa-calendar-days"></i> NOVIEMBRE 2026 - DICIEMBRE 2026</span>
-                    <h4>Desarrollador Fullstack</h4>
-                    <h5 class="empresa">Equipo SAB | Makrosoft S.A.S.</h5>
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> NOVIEMBRE 2026 - DICIEMBRE 2026</span>
+                    <h3>Desarrollador Fullstack</h3>
+                    <p class="empresa">Equipo SAB | Makrosoft S.A.S.</p>
                     <hr>
                     <p>Desarrollé nuevas funciones para una plataforma web, tanto en la parte visual como en el
                         servidor. Construí un módulo para administrar usuarios y sus permisos, y logré que la consulta de
@@ -116,9 +142,9 @@
             <div class="timeline-item right" id="exp-gse">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                    <span class="fecha"><i class="fa-regular fa-calendar-days"></i> JUNIO 2025 - JULIO 2026</span>
-                    <h4>Desarrollador Junior</h4>
-                    <h5 class="empresa">Gestión de Seguridad Electrónica S.A.</h5>
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> JUNIO 2025 - JULIO 2026</span>
+                    <h3>Desarrollador Junior</h3>
+                    <p class="empresa">Gestión de Seguridad Electrónica S.A.</p>
                     <hr>
                     <p>Me desempeñé como desarrollador backend con Node.js en un proyecto de cartera digital: creé
                         funcionalidades nuevas y di soporte a código legacy con Node.js, Express y MongoDB, entre otras
@@ -140,9 +166,9 @@
             <div class="timeline-item left" id="exp-makrosoft-back">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                    <span class="fecha"><i class="fa-regular fa-calendar-days"></i> DICIEMBRE 2024 - MAYO 2025</span>
-                    <h4>Desarrollador Back / Tester</h4>
-                    <h5 class="empresa">Makrosoft S.A.S.</h5>
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> DICIEMBRE 2024 - MAYO 2025</span>
+                    <h3>Desarrollador Back / Tester</h3>
+                    <p class="empresa">Makrosoft S.A.S.</p>
                     <hr>
                     <p>Me desempeñé como desarrollador back y tester: creé funcionalidades en Spring Boot y Keycloak
                         aplicando código limpio, pruebas unitarias, DevOps y diferentes patrones de diseño. Además, diseñé
@@ -162,9 +188,9 @@
             <div class="timeline-item right">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                    <span class="fecha"><i class="fa-regular fa-calendar-days"></i> ABRIL 2024 - JULIO 2024</span>
-                    <h4>Monitor de Control de Gestión y Acreditación</h4>
-                    <h5 class="empresa">Coordinación de la FIET | Universidad del Cauca</h5>
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> ABRIL 2024 - JULIO 2024</span>
+                    <h3>Monitor de Control de Gestión y Acreditación</h3>
+                    <p class="empresa">Coordinación de la FIET | Universidad del Cauca</p>
                     <hr>
                     <p>Realicé labores de oficina con control de documentos, revisando su calidad y corrigiéndolos, y
                         apoyé la logística de diferentes eventos de la FIET. Además, ayudé a implementar formularios de
@@ -183,9 +209,9 @@
             <div class="timeline-item left">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
-                    <span class="fecha"><i class="fa-regular fa-calendar-days"></i> MARZO 2024 - JUNIO 2024</span>
-                    <h4>Auxiliar en Análisis de Requisitos</h4>
-                    <h5 class="empresa">División de las TIC | Universidad del Cauca</h5>
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> MARZO 2024 - JUNIO 2024</span>
+                    <h3>Auxiliar en Análisis de Requisitos</h3>
+                    <p class="empresa">División de las TIC | Universidad del Cauca</p>
                     <hr>
                     <p>Apoyé labores de benchmarking para el desarrollo de un asistente virtual del nuevo portal web de
                         la Universidad del Cauca, y planteé una primera versión de los requisitos para desarrollarlo con
@@ -203,90 +229,9 @@
         </div>
     </section>
 
-    <!--SECCION SERVICIOS-->
-    <!--<section id="servicios">
-        <h3 class="titulo-seccion">MIS SERVICIOS</h3>
-        <div class="fila">
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-gears"></i></span>
-                <h4>Desarrollador Backend</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>RESTful</li>
-                    <li>Arquitectura Limpia</li>
-                    <li>API's</li>
-                </ul>
-                <p>"Me considero un desarrollador backend muy competente. La mayor parte de mi carrera ha sido
-                    utilizando Java para la creación de mis proyectos, además de la implementación de Spring Boot en la
-                    mayoría de mis proyectos de desarrollo web. Poseo habilidades para crear e implementar API RESTful
-                    con JSON y establecer conexiones con bases de datos relacionales, tambien he trabajado mucho tiempo con
-                    javascript (Node.js), usando su framework express para implementar nuevas soluciones."</p>
-            </div>
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-code"></i></span>
-                <h4>Desarrollador de Sofware</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Clean Code</li>
-                    <li>SOLID</li>
-                    <li>POO</li>
-                </ul>
-                <p>"El desarrollo de software en Java, Javascript, C++ y Python es un campo en el que puedo destacar. Como
-                    desarrollador, tengo experiencia en el uso de estos lenguajes de programación. En particular, en
-                    Java y Javascript, he trabajado en varios proyectos utilizando esta tecnología para crear aplicaciones. En C y
-                    C++, he trabajado en aplicaciones de bajo nivel, aprovechando la eficiencia y el control que ofrecen
-                    estos lenguajes. Python, por su parte, es un lenguaje que he utilizado tanto en el desarrollo de
-                    aplicaciones web como en proyectos de análisis de datos con DEAP y deteccion de objetos con YoLO."
-                </p>
-            </div>
-            <div class="servicio">
-                <span class="icono"><i class="fa-solid fa-database"></i></span>
-                <h4>Bases de Datos</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>SQL</li>
-                    <li>NoSQL</li>
-                </ul>
-                <p>"El desarrollo de software con PostgreSQL, Oracle, MySQL y MongoDB son sistemas de gestión de bases de datos que he
-                    usado, en el caso de MySQL, he desarrollado aplicaciones que utilizan esta base de datos,
-                    aprovechando su facilidad de uso. He creado esquemas de bases de datos eficientes y
-                    he implementado soluciones de almacenamiento y recuperación de datos. Ademas he usado PostgreSQl
-                    profesionalmente, en el ambito laboral y para realizar mi trabajo de grado, ultimamente he usado 
-                    mucho MongoDB como base de datos principal."</p>
-            </div>
-            
-        </div>
-        <div class="fila">
-            <div class="servicio" style="display:none;">
-                <span class="icono"><i class="fa-solid fa-robot"></i></span>
-                <h4>inteligencia Artificial (IA)</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>Deep Learning</li>
-                    <li>Clasificadores</li>
-                    <li>LLM's</li>
-                </ul>
-                <p>"En el 2024 y principios de 2025, mi aprendizaje se oriento hacia la inteligencia artificial, comenzando con las
-                    bases como lo son el perceptron simple y multicapa, pasando por la Clasificadores de imagenes,
-                    deteccion y seguimiento de objetos, y lo ultimo que ha sido los NLP y LLM para la implmentacion de
-                    un asistente virtual, junto a la introduccion a lo que es la arquitecura de un transformer."</p>
-            </div>
-            <div class="servicio">
-                <span class="icono"><i class="fa-regular fa-image"></i></i></span>
-                <h4>Diseño de Frontend</h4>
-                <hr>
-                <ul class="servicios-tag">
-                    <li>UI</li>
-                </ul>
-                <p>"Aunque el diseño no es mi especialidad, tengo conocimientos para desarrollar un frontend en Angular,
-                    así como la capacidad de implementar diseños o ideas con HTML, CSS, JavaScript y TypeScript."</p>
-            </div>
-        </div>
-    </section>-->
-
     <!--SECCION HABILIDADES-->
     <section class="contenedor-skills" id="skills">
-        <h3 class="titulo-seccion">STACK TECNOLÓGICO</h3>
+        <h2 class="titulo-seccion">STACK TECNOLÓGICO</h2>
         <div class="skill">
             <img src="./assets/img/logos/spring.png" alt="Springboot" loading="lazy" class="icon icon-card">
             <img src="./assets/img/logos/nodejs.png" alt="nodejs" loading="lazy" class="icon icon-card">
@@ -298,7 +243,7 @@
 
     <!--SECCION PROYECTOS-->
     <section id="proyectos">
-        <h3 class="titulo-seccion">Proyectos</h3>
+        <h2 class="titulo-seccion">Proyectos</h2>
         <div class="proyectos-grid">
 
             <!-- Proyecto 1: BeMyself (captura desplazable) -->
@@ -309,14 +254,14 @@
                         loading="lazy">
                 </div>
                 <div class="proyecto-cuerpo">
-                    <h4>BeMyself</h4>
+                    <h3>BeMyself</h3>
                     <a href="#exp-gse" class="proyecto-contexto">Gestión de Seguridad Electrónica S.A.</a>
                     <p>Plataforma de identidad digital: las organizaciones emiten y administran credenciales
                         verificables, y cada persona las guarda y comparte desde una billetera en su celular, con un
                         modelo de identidad autosoberana (SSI) pensado para reducir el fraude.</p>
                     <div class="proyecto-acciones">
                         <a href="https://bemyself.com/" target="_blank" rel="noopener" class="btn-proyecto">
-                            Ver sitio <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            Ver sitio <svg class="icono" viewBox="0 0 512 512" aria-hidden="true"><use href="#i-arrow-up-right-from-square"></use></svg></a>
                     </div>
                 </div>
             </article>
@@ -350,14 +295,14 @@
                     </div>
                 </div>
                 <div class="proyecto-cuerpo">
-                    <h4>SAB</h4>
+                    <h3>SAB</h3>
                     <a href="#exp-makrosoft-fullstack" class="proyecto-contexto">Makrosoft S.A.S.</a>
                     <p>Sistema de Adquisición de Bienes para el área de compras de una entidad pública: centraliza la
                         solicitud de productos, la cotización masiva con proveedores y la evaluación de ofertas por
                         calidad y precio con apoyo de analítica de datos. Trabajé en él en dos etapas del proyecto.</p>
                     <div class="proyecto-acciones">
                         <button type="button" class="btn-proyecto" data-abrir-galeria>
-                            Ver galería <i class="fa-regular fa-images"></i></button>
+                            Ver galería <svg class="icono" viewBox="0 0 576 512" aria-hidden="true"><use href="#i-images"></use></svg></button>
                         <a href="https://sab-angular_app_4201.docxflow.com:8343/sab/login" target="_blank"
                             rel="noopener" class="enlace-secundario">Ir al sitio</a>
                     </div>
@@ -388,7 +333,7 @@
                     </div>
                 </div>
                 <div class="proyecto-cuerpo">
-                    <h4>Sistema de Gestión Docente</h4>
+                    <h3>Sistema de Gestión Docente</h3>
                     <span class="proyecto-contexto">Trabajo de grado · Universidad del Cauca · 2025</span>
                     <p>Sistema web para la Facultad de Ingeniería Electrónica y Telecomunicaciones (FIET) que reúne el
                         calendario académico, la gestión de actividades docentes, las necesidades de cada plan de
@@ -396,7 +341,7 @@
                         institucional de Google. Lo desarrollé con Angular, Spring Boot y PostgreSQL.</p>
                     <div class="proyecto-acciones">
                         <button type="button" class="btn-proyecto" data-abrir-galeria>
-                            Ver galería <i class="fa-regular fa-images"></i></button>
+                            Ver galería <svg class="icono" viewBox="0 0 576 512" aria-hidden="true"><use href="#i-images"></use></svg></button>
                     </div>
                 </div>
             </article>
@@ -404,37 +349,32 @@
         </div>
     </section>
 
-    <!-- VISOR AMPLIADO DE CAPTURAS (compartido por todas las galerías) -->
-    <dialog id="visor" class="visor" aria-label="Galería de capturas">
-        <div class="visor-contenido">
-            <button type="button" class="visor-cerrar" aria-label="Cerrar galería"><i class="fa-solid fa-xmark"></i></button>
-            <button type="button" class="visor-nav visor-anterior" aria-label="Captura anterior"><i class="fa-solid fa-chevron-left"></i></button>
-            <figure>
-                <img class="visor-img" src="" alt="">
-                <figcaption class="visor-pie"></figcaption>
-            </figure>
-            <button type="button" class="visor-nav visor-siguiente" aria-label="Captura siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-        </div>
-    </dialog>
-
     <!--SECCION CONTACTO-->
     <section id="contacto">
-        <h3 class="titulo-seccion">Contacta conmigo</h3>
+        <h2 class="titulo-seccion">Contacta conmigo</h2>
         <div class="contenedor-form">
             <form action="https://formsubmit.co/e87cc0bf0950ad0d442ac16a5677f198" method="POST">
                 <div class="fila mitad">
-                    <input type="text" placeholder="Nombre Completo" name="name" class="input-mitad" required>
-                    <input type="email" placeholder="Direccion de Email" name="email" class="input-mitad" required>
+                    <label for="contacto-nombre" class="visualmente-oculto">Nombre completo</label>
+                    <input type="text" id="contacto-nombre" placeholder="Nombre completo" name="name" class="input-mitad"
+                        autocomplete="name" required>
+                    <label for="contacto-correo" class="visualmente-oculto">Correo electrónico</label>
+                    <input type="email" id="contacto-correo" placeholder="Correo electrónico" name="email" class="input-mitad"
+                        autocomplete="email" required>
                 </div>
                 <div class="fila">
-                    <input type="text" placeholder="Asunto..." name="subject" class="input-full" required>
+                    <label for="contacto-asunto" class="visualmente-oculto">Asunto</label>
+                    <input type="text" id="contacto-asunto" placeholder="Asunto..." name="subject" class="input-full" required>
                 </div>
                 <div class="fila">
-                    <textarea name="message" cols="30" rows="10" placeholder="Tu Mensaje..." class="input-full"
-                        required></textarea>
+                    <label for="contacto-mensaje" class="visualmente-oculto">Mensaje</label>
+                    <textarea id="contacto-mensaje" name="message" cols="30" rows="10" placeholder="Tu mensaje..."
+                        class="input-full" required></textarea>
                 </div>
-                <input type="submit" value="Enviar Mensaje" class="btn-enviar">
+                <input type="submit" value="Enviar mensaje" class="btn-enviar">
 
+                <!-- Campo trampa contra spam: una persona no lo ve ni lo llena; FormSubmit descarta los envíos que lo traen lleno -->
+                <input type="text" name="_honey" class="visualmente-oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
                 <input type="hidden" name="_template" value="table">
                 <input type="hidden" name="_next" value="https://edwinar99.github.io/Portafolio/">
                 <input type="hidden" name="_captcha" value="false">
@@ -442,14 +382,27 @@
         </div>
     </section>
 
+    </main>
+
+    <!-- VISOR AMPLIADO DE CAPTURAS (compartido por todas las galerías) -->
+    <dialog id="visor" class="visor" aria-label="Galería de capturas">
+        <div class="visor-contenido">
+            <button type="button" class="visor-cerrar" aria-label="Cerrar galería"><svg class="icono" viewBox="0 0 320 512" aria-hidden="true"><use href="#i-xmark"></use></svg></button>
+            <button type="button" class="visor-nav visor-anterior" aria-label="Captura anterior"><svg class="icono" viewBox="0 0 384 512" aria-hidden="true"><use href="#i-chevron-left"></use></svg></button>
+            <figure>
+                <img class="visor-img" src="" alt="">
+                <figcaption class="visor-pie"></figcaption>
+            </figure>
+            <button type="button" class="visor-nav visor-siguiente" aria-label="Captura siguiente"><svg class="icono" viewBox="0 0 384 512" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+        </div>
+    </dialog>
+
     <!--SECCION FOOTER-->
     <footer>
-        <p>Todos los derechos reservados - 2024</p>
+        <p>© 2026 · Todos los derechos reservados</p>
         <div class="redes">
-            <a href="https://www.facebook.com/edwin.adradaruiz/" style="display: none;"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://github.com/EdwinAR99"><i class="fa-brands fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/edwin-adrada-ruiz-a47307247/"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/itami_no_kami/" style="display: none;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/EdwinAR99" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icono" viewBox="0 0 496 512" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            <a href="https://www.linkedin.com/in/edwin-adrada-ruiz-a47307247/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
         </div>
     </footer>
 </body>
