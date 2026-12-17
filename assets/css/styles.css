@@ -107,6 +107,30 @@ html {
     color: #ff4080;
 }
 
+/* Selector de idioma y redes, juntos a la derecha del encabezado */
+#inicio .contenido header .contenido-header .header-extra {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+#inicio .contenido header .contenido-header .idiomas {
+    color: #fff;
+    font-weight: 100;
+    white-space: nowrap;
+}
+
+#inicio .contenido header .contenido-header .idiomas a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+#inicio .contenido header .contenido-header .idiomas a:hover,
+#inicio .contenido header .contenido-header .idiomas [aria-current] {
+    color: #ff4080;
+}
+
 #inicio .contenido header .contenido-header .seleccionado {
     color: #ff4080;
 }
@@ -941,6 +965,16 @@ footer a {
 
     #icono-nav {
         display: block;
+    }
+
+    #inicio .contenido header .contenido-header .header-extra {
+        order: 1;
+        margin-left: auto;
+        margin-right: 18px;
+    }
+
+    #icono-nav {
+        order: 2;
     }
 
     #inicio .contenido .presentacion h1 {

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edwin Adrada Ruiz | Systems Engineer · Backend Developer</title>
+    <meta name="description" content="Portfolio of Edwin Adrada Ruiz, systems engineer and back-end developer with Spring Boot and Node.js: work experience, projects and contact.">
+    <link rel="canonical" href="https://edwinar99.github.io/Portafolio/en/">
+    <link rel="alternate" hreflang="es" href="https://edwinar99.github.io/Portafolio/">
+    <link rel="alternate" hreflang="en" href="https://edwinar99.github.io/Portafolio/en/">
+    <link rel="alternate" hreflang="x-default" href="https://edwinar99.github.io/Portafolio/">
+
+    <!-- Link preview when sharing (Open Graph and Twitter) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://edwinar99.github.io/Portafolio/en/">
+    <meta property="og:title" content="Edwin Adrada Ruiz | Systems Engineer · Backend Developer">
+    <meta property="og:description" content="Portfolio of Edwin Adrada Ruiz, systems engineer and back-end developer with Spring Boot and Node.js: work experience, projects and contact.">
+    <meta property="og:image" content="https://edwinar99.github.io/Portafolio/assets/img/og-edwin.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Photo of Edwin Adrada Ruiz">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_CO">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/png" href="../assets/img/ico.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&display=swap">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261216-4">
+    <script src="../assets/js/scripts.js?v=20261216-4" defer></script>
+</head>
+
+<body>
+    <!-- Icons: Font Awesome Free 6.2.1 by @fontawesome, https://fontawesome.com (icons license CC BY 4.0) -->
+    <svg hidden xmlns="http://www.w3.org/2000/svg">
+        <symbol id="i-arrow-up-right-from-square" viewBox="0 0 512 512"><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/></symbol>
+        <symbol id="i-bars" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></symbol>
+        <symbol id="i-calendar-days" viewBox="0 0 448 512"><path d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"/></symbol>
+        <symbol id="i-chevron-left" viewBox="0 0 384 512"><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 278.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/></symbol>
+        <symbol id="i-chevron-right" viewBox="0 0 384 512"><path d="M342.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L274.7 256 105.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></symbol>
+        <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+        <symbol id="i-images" viewBox="0 0 576 512"><path d="M512 32H160c-35.35 0-64 28.65-64 64v224c0 35.35 28.65 64 64 64H512c35.35 0 64-28.65 64-64V96C576 60.65 547.3 32 512 32zM528 320c0 8.822-7.178 16-16 16h-16l-109.3-160.9C383.7 170.7 378.7 168 373.3 168c-5.352 0-10.35 2.672-13.31 7.125l-62.74 94.11L274.9 238.6C271.9 234.4 267.1 232 262 232c-5.109 0-9.914 2.441-12.93 6.574L176 336H160c-8.822 0-16-7.178-16-16V96c0-8.822 7.178-16 16-16H512c8.822 0 16 7.178 16 16V320zM224 112c-17.67 0-32 14.33-32 32s14.33 32 32 32c17.68 0 32-14.33 32-32S241.7 112 224 112zM456 480H120C53.83 480 0 426.2 0 360v-240C0 106.8 10.75 96 24 96S48 106.8 48 120v240c0 39.7 32.3 72 72 72h336c13.25 0 24 10.75 24 24S469.3 480 456 480z"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+        <symbol id="i-xmark" viewBox="0 0 320 512"><path d="M310.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 210.7 54.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L114.7 256 9.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 301.3 265.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L205.3 256 310.6 150.6z"/></symbol>
+    </svg>
+
+    <!--HOME SECTION-->
+    <section id="inicio">
+        <div class="contenido">
+            <header>
+                <div class="contenido-header">
+                    <a href="#inicio" class="logo" aria-label="Go to home">&lt;/ED&gt;</a>
+                    <nav id="nav" class="" aria-label="Sections">
+                        <ul id="links">
+                            <li><a href="#inicio" class="seleccionado">HOME</a></li>
+                            <li><a href="#sobremi">ABOUT</a></li>
+                            <li><a href="#experiencia">EXPERIENCE</a></li>
+                            <li><a href="#skills">TECHNOLOGIES</a></li>
+                            <li><a href="#proyectos">PROJECTS</a></li>
+                            <li><a href="#contacto">CONTACT</a></li>
+                        </ul>
+                    </nav>
+                    <!--ICONS-->
+                    <button type="button" id="icono-nav" aria-label="Open navigation menu" aria-expanded="false"
+                        aria-controls="nav">
+                        <svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-bars"></use></svg>
+                    </button>
+
+                    <div class="header-extra">
+                        <!--LANGUAGE SWITCHER-->
+                        <div class="idiomas">
+                            <a href="../" hreflang="es" lang="es" aria-label="Ver en español" data-idioma>ES</a> |
+                            <span aria-current="true">EN</span>
+                        </div>
+                        <!--SOCIAL NET-->
+                        <div class="redes">
+                            <a href="https://github.com/EdwinAR99" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icono" viewBox="0 0 496 512" aria-hidden="true"><use href="#i-github"></use></svg></a>
+                            <a href="https://www.linkedin.com/in/edwin-adrada-ruiz-a47307247/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="presentacion">
+                <p class="bienvenida">Welcome</p>
+                <h1>I'm <span>Edwin Adrada Ruiz</span>, SYSTEMS ENGINEER</h1>
+                <p class="descripcion">I'm a professional in systems engineering and ADSO (Software Analysis and Development,
+                    SENA). I'm passionate about software development and how it is applied; professionally, I
+                    stand out in web development, specifically on the server side and in managing SQL/NoSQL
+                    databases. I also have knowledge of front-end development, using AI in development,
+                    LangChain, requirements engineering and process modeling.</p>
+                <a href="#sobremi">See more</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+
+    <!--ABOUT ME SECTION-->
+    <section id="sobremi">
+        <div class="contenedor-foto">
+            <img src="../assets/img/foto.webp" alt="Photo of Edwin Adrada Ruiz" width="800" height="1067">
+        </div>
+        <div class="sobremi">
+            <h2 class="titulo-seccion">About me</h2>
+            <p class="saludo">Hi, I'm <span>Edwin Adrada Ruiz</span></p>
+            <p class="subtitulo">Systems Engineer and Software Developer</p>
+            <p>I'm a software developer from Colombia with 2 years of professional experience. Throughout my
+                university studies and my career, I have discovered and gained broad knowledge of software
+                development in languages such as Java, Python, C# and JavaScript. I specialize in back-end
+                development with Spring Boot and Node.js, and I have front-end foundations in Angular and
+                React. I work with relational databases (MySQL, PostgreSQL and Oracle) and non-relational ones
+                (MongoDB). I also have experience configuring and troubleshooting deployment servers: Docker
+                containers, nginx as a reverse proxy, SSL certificates, CORS and authentication with Keycloak.
+                I apply spec-driven development with OpenSpec, from analyzing user stories and proposing the
+                design to implementation and validation. In addition, I have knowledge of structured
+                programming, object-oriented programming (OOP) and artificial intelligence (AI), and
+                experience in quality assurance (QA), agile frameworks, requirements definition and software
+                testing.</p>
+            <a href="https://drive.google.com/file/d/1mbrbpq5Xj-GlOToyIdY1ya1jiCmE3oQA/view?usp=sharing" target="_blank" rel="noopener">Download CV (Spanish)</a>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experiencia">
+        <h2 class="titulo-seccion">WORK EXPERIENCE</h2>
+        <div class="timeline">
+
+            <!-- Entry 1 (Left) -->
+            <div class="timeline-item left" id="exp-makrosoft-fullstack">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> NOVEMBER 2026 - DECEMBER 2026</span>
+                    <h3>Full-Stack Developer</h3>
+                    <p class="empresa">SAB Team | Makrosoft S.A.S.</p>
+                    <hr>
+                    <p>I developed new features for a web platform, on both the front end and the server. I
+                        built a module to manage users and their permissions, and cut the query for more than
+                        15,000 users from over 2 hours to about 6 seconds. I also set up the testing
+                        environment and helped turn the system into a product that can be adapted to different
+                        organizations.</p>
+                    <div class="tags">
+                        <span>Angular</span>
+                        <span>Spring Boot</span>
+                        <span>Java 21</span>
+                        <span>PostgreSQL</span>
+                        <span>Keycloak</span>
+                        <span>Docker</span>
+                        <span>nginx</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Entry 2 (Right) -->
+            <div class="timeline-item right" id="exp-gse">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> JUNE 2025 - JULY 2026</span>
+                    <h3>Junior Developer</h3>
+                    <p class="empresa">Gestión de Seguridad Electrónica S.A.</p>
+                    <hr>
+                    <p>I worked as a back-end developer with Node.js on a digital wallet project: I built new
+                        features and supported legacy code with Node.js, Express and MongoDB, among other
+                        technologies. I supported environment deployments (QA, PRE, DEMO, PROD), code
+                        documentation, microservice management, REST service consumption, requirements
+                        definition, sockets, messaging with AWS and test execution.</p>
+                    <div class="tags">
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                        <span>AWS</span>
+                        <span>Microservices</span>
+                        <span>Scrum</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Entry 3 (Left) -->
+            <div class="timeline-item left" id="exp-makrosoft-back">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> DECEMBER 2024 - MAY 2025</span>
+                    <h3>Back-End Developer / Tester</h3>
+                    <p class="empresa">Makrosoft S.A.S.</p>
+                    <hr>
+                    <p>I worked as a back-end developer and tester: I built features with Spring Boot and
+                        Keycloak applying clean code, unit testing, DevOps and different design patterns. I
+                        also designed and ran functional tests on the deployed system, following the Scrum
+                        methodology and documenting processes consistently.</p>
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>PostgreSQL</span>
+                        <span>Scrum</span>
+                        <span>Jira</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Entry 4 (Right) -->
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> APRIL 2024 - JULY 2024</span>
+                    <h3>Student Assistant, Management Control and Accreditation</h3>
+                    <p class="empresa">FIET Coordination Office | Universidad del Cauca</p>
+                    <hr>
+                    <p>I handled office work with document control, reviewing documents for quality and
+                        correcting them, and supported the logistics of different FIET events. I also helped
+                        implement Google Forms for receiving undergraduate theses, in order to streamline the
+                        process in line with the regulations.</p>
+                    <div class="tags">
+                        <span>Google Forms</span>
+                        <span>Office Word</span>
+                        <span>Office Excel</span>
+                        <span>Office Power Point</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Entry 5 (Left) -->
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="fecha"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-calendar-days"></use></svg> MARCH 2024 - JUNE 2024</span>
+                    <h3>Requirements Analysis Assistant</h3>
+                    <p class="empresa">ICT Division | Universidad del Cauca</p>
+                    <hr>
+                    <p>I supported benchmarking work for the development of a virtual assistant for the new
+                        web portal of the Universidad del Cauca, and drafted a first version of the
+                        requirements to build it with LangChain, along with a prototype.</p>
+                    <div class="tags">
+                        <span>Office Word</span>
+                        <span>Office Power Point</span>
+                        <span>ISO 9001</span>
+                        <span>ISO 27001</span>
+                        <span>Backlog</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--SKILLS SECTION-->
+    <section class="contenedor-skills" id="skills">
+        <h2 class="titulo-seccion">TECH STACK</h2>
+        <div class="skill">
+            <img src="../assets/img/logos/spring.png" alt="Springboot" loading="lazy" class="icon icon-card">
+            <img src="../assets/img/logos/nodejs.png" alt="nodejs" loading="lazy" class="icon icon-card">
+            <img src="../assets/img/logos/github.png" alt="github" loading="lazy" class="icon icon-card">
+            <img src="../assets/img/logos/postgresql.png" alt="postgresql" loading="lazy" class="icon icon-card">
+            <img src="../assets/img/logos/mongodb.png" alt="mongodb" loading="lazy" class="icon icon-card">
+        </div>
+    </section>
+
+    <!--PROJECTS SECTION-->
+    <section id="proyectos">
+        <h2 class="titulo-seccion">Projects</h2>
+        <div class="proyectos-grid">
+
+            <!-- Project 1: BeMyself (scrolling screenshot) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-preview--scroll">
+                    <img src="../assets/img/proyectos/bemyself/pagina.webp"
+                        alt="BeMyself: the site's full home page, from the hero section to the footer"
+                        loading="lazy">
+                </div>
+                <div class="proyecto-cuerpo">
+                    <h3>BeMyself</h3>
+                    <a href="#exp-gse" class="proyecto-contexto">Gestión de Seguridad Electrónica S.A.</a>
+                    <p>Digital identity platform: organizations issue and manage verifiable credentials, and
+                        each person stores and shares them from a wallet on their phone, using a
+                        self-sovereign identity (SSI) model designed to reduce fraud.</p>
+                    <div class="proyecto-acciones">
+                        <a href="https://bemyself.com/" target="_blank" rel="noopener" class="btn-proyecto">
+                            View site <svg class="icono" viewBox="0 0 512 512" aria-hidden="true"><use href="#i-arrow-up-right-from-square"></use></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2: SAB (gallery) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-galeria" data-galeria>
+                    <img class="galeria-principal" src="../assets/img/proyectos/sab/01-perfil.webp"
+                        alt="SAB: user profile with its assigned roles" loading="lazy">
+                    <div class="galeria-miniaturas">
+                        <button type="button" class="galeria-mini activa" aria-pressed="true"
+                            data-src="../assets/img/proyectos/sab/01-perfil.webp"
+                            data-alt="SAB: user profile with its assigned roles">
+                            <img src="../assets/img/proyectos/sab/01-perfil.webp" alt="View user profile" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="../assets/img/proyectos/sab/02-usuarios.webp"
+                            data-alt="SAB: user management with filters by name, role and status">
+                            <img src="../assets/img/proyectos/sab/02-usuarios.webp" alt="View user management" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="../assets/img/proyectos/sab/03-roles.webp"
+                            data-alt="SAB: assigning roles to a user">
+                            <img src="../assets/img/proyectos/sab/03-roles.webp" alt="View role assignment" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="../assets/img/proyectos/sab/04-login.webp"
+                            data-alt="SAB: sign-in for staff and suppliers">
+                            <img src="../assets/img/proyectos/sab/04-login.webp" alt="View sign-in" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+                <div class="proyecto-cuerpo">
+                    <h3>SAB</h3>
+                    <a href="#exp-makrosoft-fullstack" class="proyecto-contexto">Makrosoft S.A.S.</a>
+                    <p>Goods Procurement System (Sistema de Adquisición de Bienes) for the purchasing
+                        department of a public entity: it centralizes product requests, bulk quotations with
+                        suppliers and the evaluation of offers by quality and price, supported by data
+                        analytics. I worked on it in two stages of the project.</p>
+                    <div class="proyecto-acciones">
+                        <button type="button" class="btn-proyecto" data-abrir-galeria>
+                            View gallery <svg class="icono" viewBox="0 0 576 512" aria-hidden="true"><use href="#i-images"></use></svg></button>
+                        <a href="https://sab-angular_app_4201.docxflow.com:8343/sab/login" target="_blank"
+                            rel="noopener" class="enlace-secundario">Visit site</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3: Sistema de Gestión Docente (gallery) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-galeria" data-galeria>
+                    <img class="galeria-principal" src="../assets/img/proyectos/gestion-docente/02-inicio.webp"
+                        alt="Sistema de Gestión Docente: home screen with the module menu" loading="lazy">
+                    <div class="galeria-miniaturas">
+                        <button type="button" class="galeria-mini activa" aria-pressed="true"
+                            data-src="../assets/img/proyectos/gestion-docente/02-inicio.webp"
+                            data-alt="Sistema de Gestión Docente: home screen with the module menu">
+                            <img src="../assets/img/proyectos/gestion-docente/02-inicio.webp" alt="View home screen" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="../assets/img/proyectos/gestion-docente/03-plan-estudio.webp"
+                            data-alt="Sistema de Gestión Docente: details of a study plan with its courses">
+                            <img src="../assets/img/proyectos/gestion-docente/03-plan-estudio.webp" alt="View study plan details" loading="lazy">
+                        </button>
+                        <button type="button" class="galeria-mini" aria-pressed="false"
+                            data-src="../assets/img/proyectos/gestion-docente/01-login.webp"
+                            data-alt="Sistema de Gestión Docente: sign-in with the institutional Google account">
+                            <img src="../assets/img/proyectos/gestion-docente/01-login.webp" alt="View sign-in" loading="lazy">
+                        </button>
+                    </div>
+                </div>
+                <div class="proyecto-cuerpo">
+                    <h3>Sistema de Gestión Docente</h3>
+                    <span class="proyecto-contexto">Undergraduate thesis · Universidad del Cauca · 2025</span>
+                    <p>Web system for the Faculty of Electronic and Telecommunications Engineering (FIET)
+                        that brings together the academic calendar, the management of teaching activities, the
+                        needs of each study plan, statistics and access to teacher evaluation, with sign-in
+                        through the institutional Google account. I developed it with Angular, Spring Boot and
+                        PostgreSQL.</p>
+                    <div class="proyecto-acciones">
+                        <button type="button" class="btn-proyecto" data-abrir-galeria>
+                            View gallery <svg class="icono" viewBox="0 0 576 512" aria-hidden="true"><use href="#i-images"></use></svg></button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4: Cuadre (phone screenshots; each one opens the viewer) -->
+            <article class="proyecto-card">
+                <div class="proyecto-preview proyecto-preview--movil" data-galeria>
+                    <button type="button" class="galeria-mini"
+                        data-src="../assets/img/proyectos/cuadre/01-inicio.webp"
+                        data-alt="Cuadre: home with the total balance, the accounts and the month's income vs. expenses chart">
+                        <img src="../assets/img/proyectos/cuadre/01-inicio.webp"
+                            alt="Cuadre: home with the total balance, the accounts and the month's income vs. expenses chart"
+                            width="720" height="1558" loading="lazy">
+                    </button>
+                    <button type="button" class="galeria-mini"
+                        data-src="../assets/img/proyectos/cuadre/02-movimientos.webp"
+                        data-alt="Cuadre: the month's transactions grouped by day, with search and filters by type, account and category">
+                        <img src="../assets/img/proyectos/cuadre/02-movimientos.webp"
+                            alt="Cuadre: the month's transactions grouped by day, with search and filters by type, account and category"
+                            width="720" height="1558" loading="lazy">
+                    </button>
+                    <button type="button" class="galeria-mini"
+                        data-src="../assets/img/proyectos/cuadre/03-presupuestos.webp"
+                        data-alt="Cuadre: active budgets with their spending progress and an upcoming budget">
+                        <img src="../assets/img/proyectos/cuadre/03-presupuestos.webp"
+                            alt="Cuadre: active budgets with their spending progress and an upcoming budget"
+                            width="720" height="1558" loading="lazy">
+                    </button>
+                    <button type="button" class="galeria-mini"
+                        data-src="../assets/img/proyectos/cuadre/04-reportes.webp"
+                        data-alt="Cuadre: monthly report with income, expenses, net savings and spending by category">
+                        <img src="../assets/img/proyectos/cuadre/04-reportes.webp"
+                            alt="Cuadre: monthly report with income, expenses, net savings and spending by category"
+                            width="720" height="1558" loading="lazy">
+                    </button>
+                </div>
+                <div class="proyecto-cuerpo">
+                    <h3>Cuadre</h3>
+                    <span class="proyecto-contexto">Personal project · 2026</span>
+                    <p>Personal finance Android app to keep track of accounts, expenses and income, scheduled
+                        payments with reminders, savings goals and budgets. It works offline and keeps the
+                        data only on the phone, with no accounts or cloud. I built it with JavaScript,
+                        Capacitor and Chart.js.</p>
+                    <div class="proyecto-acciones">
+                        <button type="button" class="btn-proyecto" data-abrir-galeria>
+                            View gallery <svg class="icono" viewBox="0 0 576 512" aria-hidden="true"><use href="#i-images"></use></svg></button>
+                        <a href="https://github.com/EdwinAR99/cuadre" target="_blank" rel="noopener"
+                            class="enlace-secundario">View code <svg class="icono" viewBox="0 0 496 512" aria-hidden="true"><use href="#i-github"></use></svg></a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!--CONTACT SECTION-->
+    <section id="contacto">
+        <h2 class="titulo-seccion">Contact me</h2>
+        <div class="contenedor-form">
+            <form action="https://formsubmit.co/e87cc0bf0950ad0d442ac16a5677f198" method="POST">
+                <div class="fila mitad">
+                    <label for="contacto-nombre" class="visualmente-oculto">Full name</label>
+                    <input type="text" id="contacto-nombre" placeholder="Full name" name="name" class="input-mitad"
+                        autocomplete="name" required>
+                    <label for="contacto-correo" class="visualmente-oculto">Email address</label>
+                    <input type="email" id="contacto-correo" placeholder="Email address" name="email" class="input-mitad"
+                        autocomplete="email" required>
+                </div>
+                <div class="fila">
+                    <label for="contacto-asunto" class="visualmente-oculto">Subject</label>
+                    <input type="text" id="contacto-asunto" placeholder="Subject..." name="subject" class="input-full" required>
+                </div>
+                <div class="fila">
+                    <label for="contacto-mensaje" class="visualmente-oculto">Message</label>
+                    <textarea id="contacto-mensaje" name="message" cols="30" rows="10" placeholder="Your message..."
+                        class="input-full" required></textarea>
+                </div>
+                <input type="submit" value="Send message" class="btn-enviar">
+
+                <!-- Spam honeypot: people neither see nor fill it in; FormSubmit discards submissions that have it filled -->
+                <input type="text" name="_honey" class="visualmente-oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="https://edwinar99.github.io/Portafolio/en/">
+                <input type="hidden" name="_captcha" value="false">
+            </form>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- SCREENSHOT VIEWER (shared by all galleries) -->
+    <dialog id="visor" class="visor" aria-label="Screenshot gallery">
+        <div class="visor-contenido">
+            <button type="button" class="visor-cerrar" aria-label="Close gallery"><svg class="icono" viewBox="0 0 320 512" aria-hidden="true"><use href="#i-xmark"></use></svg></button>
+            <button type="button" class="visor-nav visor-anterior" aria-label="Previous screenshot"><svg class="icono" viewBox="0 0 384 512" aria-hidden="true"><use href="#i-chevron-left"></use></svg></button>
+            <figure>
+                <img class="visor-img" src="" alt="">
+                <figcaption class="visor-pie"></figcaption>
+            </figure>
+            <button type="button" class="visor-nav visor-siguiente" aria-label="Next screenshot"><svg class="icono" viewBox="0 0 384 512" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+        </div>
+    </dialog>
+
+    <!--FOOTER SECTION-->
+    <footer>
+        <p>© 2026 · All rights reserved</p>
+        <div class="redes">
+            <a href="https://github.com/EdwinAR99" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icono" viewBox="0 0 496 512" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            <a href="https://www.linkedin.com/in/edwin-adrada-ruiz-a47307247/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icono" viewBox="0 0 448 512" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,3 +1,10 @@
+// Textos que arma el script, según el idioma de la página (<html lang>)
+const idioma = document.documentElement.lang.startsWith("en") ? "en" : "es";
+const TEXTOS = {
+  es: { de: "de", abrirMenu: "Abrir menú de navegación", cerrarMenu: "Cerrar menú de navegación" },
+  en: { de: "of", abrirMenu: "Open navigation menu", cerrarMenu: "Close navigation menu" }
+};
+
 // Marca como activo el enlace del menú recibido y desmarca los demás
 function seleccionar(link) {
   document.querySelectorAll("#links a").forEach(function (opcion) {
@@ -11,7 +18,7 @@ function abrirCerrarMenu() {
   const boton = document.getElementById("icono-nav");
   const abierto = nav.classList.toggle("responsive");
   boton.setAttribute("aria-expanded", String(abierto));
-  boton.setAttribute("aria-label", abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación");
+  boton.setAttribute("aria-label", abierto ? TEXTOS[idioma].cerrarMenu : TEXTOS[idioma].abrirMenu);
 }
 
 function cerrarMenu() {
@@ -19,7 +26,7 @@ function cerrarMenu() {
   const boton = document.getElementById("icono-nav");
   nav.classList.remove("responsive");
   boton.setAttribute("aria-expanded", "false");
-  boton.setAttribute("aria-label", "Abrir menú de navegación");
+  boton.setAttribute("aria-label", TEXTOS[idioma].abrirMenu);
 }
 
 // El script se carga con defer; DOMContentLoaded sigue siendo el punto de arranque
@@ -27,6 +34,8 @@ document.addEventListener("DOMContentLoaded", function () {
   const sections = document.querySelectorAll("section");
   let seccionActiva = null;
   let pendiente = false;
+  const enlaceIdioma = document.querySelector("[data-idioma]");
+  const baseIdioma = enlaceIdioma ? enlaceIdioma.getAttribute("href").split("#")[0] : "";
 
   // Marca en el menú la sección con más área visible; solo actúa si cambió
   function detectVisibleSection() {
@@ -50,6 +59,9 @@ document.addEventListener("DOMContentLoaded", function () {
     seccionActiva = mostVisibleSection;
     const link = document.querySelector('#links a[href="#' + mostVisibleSection.id + '"]');
     if (link) seleccionar(link);
+
+    // El selector de idioma lleva a la misma sección en la otra versión
+    if (enlaceIdioma) enlaceIdioma.href = baseIdioma + "#" + mostVisibleSection.id;
   }
 
   // A lo sumo un cálculo por fotograma, en lugar de uno por cada evento de scroll
@@ -92,7 +104,7 @@ function iniciarGalerias() {
     indice = (i + capturas.length) % capturas.length;
     visorImg.src = capturas[indice].src;
     visorImg.alt = capturas[indice].alt;
-    visorPie.textContent = capturas[indice].alt + " (" + (indice + 1) + " de " + capturas.length + ")";
+    visorPie.textContent = capturas[indice].alt + " (" + (indice + 1) + " " + TEXTOS[idioma].de + " " + capturas.length + ")";
   }
 
   document.querySelectorAll("[data-galeria]").forEach(function (galeria) {
