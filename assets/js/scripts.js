@@ -99,8 +99,15 @@ function iniciarGalerias() {
     const principal = galeria.querySelector(".galeria-principal");
     const minis = galeria.querySelectorAll(".galeria-mini");
 
-    minis.forEach(function (mini) {
+    minis.forEach(function (mini, i) {
       mini.addEventListener("click", function () {
+        // Sin imagen principal (capturas de teléfono): la captura pulsada se abre en el visor
+        if (!principal) {
+          capturas = capturasDe(galeria);
+          mostrarEnVisor(i);
+          visor.showModal();
+          return;
+        }
         principal.src = mini.dataset.src;
         principal.alt = mini.dataset.alt;
         minis.forEach(function (m) {

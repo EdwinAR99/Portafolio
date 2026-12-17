@@ -547,7 +547,7 @@ html {
     margin: 0 auto;
     padding: 0 15px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px;
     align-items: stretch;
 }
@@ -724,6 +724,35 @@ a.proyecto-contexto:hover {
 }
 
 .galeria-mini.activa {
+    border-color: #ff4080;
+}
+
+/* Vista previa: capturas verticales de teléfono, completas y en fila (Cuadre).
+   256px = misma altura que la galería con imagen principal y miniaturas. */
+.proyecto-preview--movil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 256px;
+    padding: 10px;
+}
+
+.proyecto-preview--movil .galeria-mini {
+    flex: 0 1 auto;
+    height: 100%;
+    border-radius: 8px;
+    opacity: 1;
+}
+
+.proyecto-preview--movil .galeria-mini img {
+    width: auto;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.proyecto-preview--movil .galeria-mini:hover {
     border-color: #ff4080;
 }
 
@@ -948,6 +977,24 @@ footer a {
     .proyectos-grid {
         grid-template-columns: 1fr;
         max-width: 560px;
+    }
+
+    /* Las 4 capturas siguen en una fila: se reparten el ancho y la altura se ajusta sola */
+    .proyecto-preview--movil {
+        height: auto;
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .proyecto-preview--movil .galeria-mini {
+        flex: 1;
+        min-width: 0;
+        height: auto;
+    }
+
+    .proyecto-preview--movil .galeria-mini img {
+        width: 100%;
+        height: auto;
     }
 
     .visor-contenido {
