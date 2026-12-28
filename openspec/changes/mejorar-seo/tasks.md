@@ -13,10 +13,10 @@
 
 ## 3. Search Console y enlaces
 
-- [ ] 3.1 Edwin crea en Search Console la propiedad de prefijo `https://edwinar99.github.io/Portafolio/` y entrega la etiqueta de verificación. Agregarla en `index.html` y verificar que Search Console confirma la propiedad después de publicar.
+- [ ] 3.1 Edwin crea en Search Console la propiedad de prefijo `https://edwinar99.github.io/Portafolio/` y entrega el archivo de verificación. Publicarlo en la raíz del repositorio y verificar que Search Console confirma la propiedad después de publicar.
 - [ ] 3.2 Enviar `sitemap.xml` y pedir la indexación de las dos direcciones en Search Console. Verificar que el mapa figura como leído, con 2 páginas.
 - [x] 3.3 Con la autorización de Edwin, poner la dirección del portafolio y una descripción en el repositorio de GitHub. Verificar con `gh repo view --json homepageUrl,description`.
-- [ ] 3.4 Edwin agrega la dirección en el campo de sitio web de su perfil de GitHub y en LinkedIn. Verificar que ambos enlaces abren el portafolio.
+- [x] 3.4 Edwin agrega la dirección en el campo de sitio web de su perfil de GitHub y en LinkedIn. Verificar que ambos enlaces abren el portafolio.
 
 ## 4. Revisión final
 

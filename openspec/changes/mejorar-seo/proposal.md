@@ -31,7 +31,7 @@ Fuera de alcance:
 
 ## Impact
 
-- `index.html` y `en/index.html`: `<title>`, `og:title`, saludo de la portada, bloque JSON-LD y, en la versión en español, la verificación de Search Console.
+- `index.html` y `en/index.html`: `<title>`, `og:title`, saludo de la portada y bloque JSON-LD.
 - `assets/css/styles.css`: en móvil, la portada crece con su contenido para que el encabezado no tape el saludo.
-- `sitemap.xml`: archivo nuevo en la raíz del repositorio.
+- `sitemap.xml` y `google78193c54dd201eb7.html` (verificación de Search Console): archivos nuevos en la raíz del repositorio.
 - Fuera del código: Search Console, ajustes del repositorio y perfiles de GitHub y LinkedIn.

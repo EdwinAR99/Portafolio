@@ -23,3 +23,5 @@ Las únicas diferencias admitidas son el `canonical` del `<head>`, el enlace del
 ## Buscadores
 
 `sitemap.xml` lista las direcciones canónicas de las dos páginas. Se actualiza solo al agregar o quitar una página, y se envía desde Google Search Console.
+
+`google78193c54dd201eb7.html` demuestra a Google que el sitio es de Edwin. No se debe borrar ni renombrar.

@@ -52,7 +52,7 @@ Un bloque `<script type="application/ld+json">` en el `<head>` de cada página, 
 
 ### Search Console
 
-Se usa una propiedad de tipo prefijo de URL para `https://edwinar99.github.io/Portafolio/`, verificada con la etiqueta `<meta name="google-site-verification">` que entrega Google. No se puede verificar por DNS porque el dominio es de GitHub. La etiqueta va solo en `index.html`; su valor es público por diseño.
+Se usa una propiedad de tipo prefijo de URL para `https://edwinar99.github.io/Portafolio/`, verificada con el archivo HTML que entrega Google (`google78193c54dd201eb7.html`), publicado en la raíz del repositorio. No se puede verificar por DNS porque el dominio es de GitHub. El archivo es público por diseño y no se borra: Google lo vuelve a consultar para mantener la verificación.
 
 ### Enlaces hacia el portafolio
 
