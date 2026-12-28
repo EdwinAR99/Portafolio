@@ -48,7 +48,7 @@ html {
     background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../img/Background.jpg");
     background-size: cover;
     background-position: center center;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 #inicio .contenido header {
@@ -141,8 +141,9 @@ html {
 }
 
 #inicio .contenido .presentacion {
-    max-width: 1100;
-    height: 100vh;
+    /* Crece si el texto no cabe, sin quedar bajo el encabezado fijo */
+    min-height: 100vh;
+    padding: 80px 15px 20px;
     margin: auto;
     color: #fff;
     display: flex;
@@ -156,6 +157,7 @@ html {
     margin-bottom: 20px;
     text-transform: uppercase;
     letter-spacing: 5px;
+    text-align: center;
 }
 
 #inicio .contenido .presentacion h1 {
@@ -350,6 +352,8 @@ html {
     background-color: inherit;
     width: 50%;
     box-sizing: border-box;
+    /* Al llegar desde un proyecto, el encabezado fijo no tapa la tarjeta */
+    scroll-margin-top: 65px;
 }
 
 /* Posición Izquierda / Derecha */
@@ -806,17 +810,17 @@ a.proyecto-contexto:hover {
     padding: 10px;
 }
 
+/* El ancho manda y la altura lo sigue: si la tarjeta es angosta se encogen, no se recortan */
 .proyecto-preview--movil .galeria-mini {
-    flex: 0 1 auto;
-    height: 100%;
+    flex: 0 1 111px;
+    min-width: 0;
     border-radius: 8px;
     opacity: 1;
 }
 
 .proyecto-preview--movil .galeria-mini img {
-    width: auto;
-    height: 100%;
-    object-fit: contain;
+    width: 100%;
+    height: auto;
     border-radius: 6px;
 }
 
@@ -838,8 +842,7 @@ a.proyecto-contexto:hover {
     }
 
     .proyecto-card--ancha .galeria-mini {
-        flex: none;
-        height: 236px;
+        flex: 0 0 114px;
     }
 }
 
@@ -871,8 +874,10 @@ a.proyecto-contexto:hover {
 
 .visor-img {
     display: block;
-    max-width: 85vw;
-    max-height: 82vh;
+    margin: 0 auto;
+    /* Descuentan las flechas de los lados y el pie de la captura */
+    max-width: calc(95vw - 110px);
+    max-height: min(82vh, calc(95vh - 60px));
     border-radius: 8px;
 }
 
@@ -1097,38 +1102,28 @@ footer a {
         order: 2;
     }
 
-    /* La portada crece si el texto no cabe, sin quedar bajo el encabezado fijo */
-    #inicio {
-        height: auto;
-        min-height: 100vh;
-    }
-
-    #inicio .contenido .presentacion {
-        height: auto;
-        min-height: 100vh;
-        padding: 80px 15px 20px;
-    }
-
-    #inicio .contenido .presentacion .bienvenida {
-        text-align: center;
-    }
-
     #inicio .contenido .presentacion h1 {
         font-size: 40px;
     }
 
     #sobremi {
-        padding: 50px 0;
+        padding: 80px 0 50px;
         display: block;
     }
 
     #sobremi .contenedor-foto {
+        margin: 0 auto 20px;
         max-width: 200px;
         padding: 8px;
     }
 
     #sobremi .contenedor-foto img {
         padding: 8px;
+    }
+
+    #sobremi .sobremi {
+        margin-left: auto;
+        margin-right: auto;
     }
 
     #sobremi .sobremi .titulo-seccion {
@@ -1172,6 +1167,23 @@ footer a {
         height: auto;
     }
 
+    #contacto {
+        padding: 80px 15px;
+    }
+
+    #contacto .contenedor-form .mitad {
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    #contacto .contenedor-form .mitad input {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+/* Visor en vertical: las flechas van debajo de la captura, y todo cabe sin desplazarse */
+@media screen and (max-width: 900px) and (orientation: portrait) {
     .visor-contenido {
         flex-wrap: wrap;
         justify-content: center;
@@ -1189,17 +1201,15 @@ footer a {
         order: 3;
     }
 
-    #contacto {
-        padding: 50px 15px;
+    .visor-img {
+        max-width: 90vw;
+        max-height: calc(95vh - 140px);
     }
+}
 
-    #contacto .contenedor-form .mitad {
-        margin-bottom: 15px;
-        display: block;
-    }
-
-    #contacto .contenedor-form .mitad input {
-        width: 100%;
-        margin-bottom: 15px;
+/* Teléfonos muy angostos: más ancho útil para los títulos de la experiencia */
+@media screen and (max-width: 340px) {
+    .timeline-content {
+        padding: 20px;
     }
 }
