@@ -824,6 +824,25 @@ a.proyecto-contexto:hover {
     border-color: #ff4080;
 }
 
+/* Última tarjeta a todo el ancho: vista previa a un lado y texto al otro (Dúo Ride) */
+@media screen and (min-width: 901px) {
+    .proyecto-card--ancha {
+        grid-column: 1 / -1;
+        flex-direction: row;
+    }
+
+    .proyecto-card--ancha .proyecto-preview--movil {
+        flex: none;
+        height: auto;
+        min-height: 256px;
+    }
+
+    .proyecto-card--ancha .galeria-mini {
+        flex: none;
+        height: 236px;
+    }
+}
+
 /* Visor ampliado */
 .visor {
     border: 0;
