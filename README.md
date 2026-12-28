@@ -18,7 +18,7 @@ paridad() { grep -oE '(id|class|src|href|data-src)="[^"]*"' "$1" | sed 's#\.\./a
 diff <(paridad index.html) <(paridad en/index.html)
 ```
 
-Las únicas diferencias admitidas son el `canonical` del `<head>` y el enlace del selector de idioma (`./en/` frente a `../`).
+Las únicas diferencias admitidas son el `canonical` del `<head>`, el enlace del selector de idioma (`./en/` frente a `../`) y los enlaces de WhatsApp, que llevan el mensaje inicial en el idioma de la página.
 
 ## Buscadores
 

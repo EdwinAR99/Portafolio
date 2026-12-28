@@ -107,6 +107,11 @@ html {
     color: #ff4080;
 }
 
+/* Copia de las redes dentro del menú desplegable: solo se ve en pantallas angostas */
+.redes-menu {
+    display: none;
+}
+
 /* Selector de idioma y redes, juntos a la derecha del encabezado */
 #inicio .contenido header .contenido-header .header-extra {
     display: flex;
@@ -898,6 +903,30 @@ a.proyecto-contexto:hover {
     text-decoration-thickness: 5px;
 }
 
+#contacto .contacto-datos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 40px;
+    margin: 30px auto 40px;
+}
+
+#contacto .contacto-datos a {
+    color: #111135;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+#contacto .contacto-datos a:hover {
+    text-decoration: underline;
+}
+
+#contacto .contacto-datos .icono {
+    margin-right: 6px;
+    color: #ff4080;
+}
+
 #contacto .contenedor-form {
     max-width: 1100px;
     margin: auto;
@@ -974,9 +1003,42 @@ footer a {
 }
 
 /* SECCION RESPONSIVE */
+/* Encabezado compacto: con cuatro íconos no cabe en una línea en este rango */
+@media screen and (min-width: 901px) and (max-width: 1100px) {
+    #inicio .contenido header .contenido-header nav,
+    #inicio .contenido header .contenido-header .idiomas {
+        font-size: 14px;
+    }
+
+    #inicio .contenido header .contenido-header nav ul li a {
+        margin: 0 5px;
+        white-space: nowrap;
+    }
+
+    #inicio .contenido header .contenido-header .header-extra {
+        gap: 8px;
+    }
+
+    #inicio .contenido header .contenido-header .redes {
+        white-space: nowrap;
+    }
+}
+
 @media screen and (max-width:900px) {
-    .redes {
+    .header-extra .redes {
         display: none;
+    }
+
+    .redes-menu {
+        display: block;
+        margin-top: 15px;
+        text-align: center;
+        font-size: 22px;
+    }
+
+    #contacto .contacto-datos {
+        flex-direction: column;
+        align-items: center;
     }
 
     nav {
