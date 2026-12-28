@@ -1124,6 +1124,7 @@ footer a {
     #sobremi .sobremi {
         margin-left: auto;
         margin-right: auto;
+        padding: 0 25px;
     }
 
     #sobremi .sobremi .titulo-seccion {
