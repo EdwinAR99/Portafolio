@@ -977,6 +977,22 @@ footer a {
         order: 2;
     }
 
+    /* La portada crece si el texto no cabe, sin quedar bajo el encabezado fijo */
+    #inicio {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    #inicio .contenido .presentacion {
+        height: auto;
+        min-height: 100vh;
+        padding: 80px 15px 20px;
+    }
+
+    #inicio .contenido .presentacion .bienvenida {
+        text-align: center;
+    }
+
     #inicio .contenido .presentacion h1 {
         font-size: 40px;
     }

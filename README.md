@@ -19,3 +19,7 @@ diff <(paridad index.html) <(paridad en/index.html)
 ```
 
 Las únicas diferencias admitidas son el `canonical` del `<head>` y el enlace del selector de idioma (`./en/` frente a `../`).
+
+## Buscadores
+
+`sitemap.xml` lista las direcciones canónicas de las dos páginas. Se actualiza solo al agregar o quitar una página, y se envía desde Google Search Console.
